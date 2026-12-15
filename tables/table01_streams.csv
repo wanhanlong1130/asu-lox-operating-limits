@@ -1,0 +1,11 @@
+stream,stage,phase,flow_mol_s,N2_mol_pct,O2_mol_pct,Ar_mol_pct
+Nitrogen product,1,V,210.81,99.9922,0.0050,0.0028
+Nitrogen reflux,1,L,275.11,99.9838,0.0005,0.0157
+Waste nitrogen,3,V,583.50,93.40,5.40,1.20
+Impure nitrogen,15,L,215.30,81.31,17.50,1.19
+Rich liquid,27,L,72.16,61.25,37.32,1.43
+Expanded air,36,V,112.40,78.18,20.90,0.93
+Liquid air return,37,L,276.79,61.47,37.10,1.43
+Argon side draw,55,V,233.06,0.0159,93.6841,6.30
+Argon return,77,L,224.35,0.0046,93.7288,6.27
+Bottom oxygen,111,L,148.74,0.00,99.7650,0.2350

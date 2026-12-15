@@ -1,0 +1,7 @@
+feed,LP_stages,O2_mol_pct,duty_kW,margin_mK,shifted_mK
+"Binary, normalised",26,99.9998,469.08,+10.49,-3.20
+"Binary, fixed O₂",26,99.9998,469.09,-22.96,-36.60
+Ternary,26,98.99,468.10,+137.91,+124.33
+Ternary,40,99.43,468.35,+112.33,+98.75
+Ternary,56,99.74,468.51,+94.78,+81.18
+Ternary,78,99.91,468.61,+84.57,+70.97

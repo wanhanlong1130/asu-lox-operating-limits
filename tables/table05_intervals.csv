@@ -1,0 +1,5 @@
+LP_stages,cold_end_kmol_h,shifted_kmol_h,lower_limit,upper_limit,O2_only_max_kmol_h
+26,2–42,2–42,Nitrogen,Oxygen,42
+40,9–94,14–94,Pinch,Oxygen,94
+56,14–109,20–109,Pinch,Cooling,116
+78,16–109,22–109,Pinch,Cooling,124
